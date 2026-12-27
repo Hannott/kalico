@@ -14,6 +14,12 @@ corrected, which slightly alters the toolhead motion produced by the
 required, but printed results with `3hump_ei` may differ marginally from
 before.
 
+20261102: The extruder pressure-advance smoother kernels are now generated
+by a more accurate fitting procedure, so extruder motion under input shaping
+(with pressure advance) shifts slightly for all shaper types. No
+configuration change is required, but printed results may differ marginally
+from before.
+
 20261021: The temporary acceleration and velocity limits applied during
 `TEST_RESONANCES` and `SHAPER_CALIBRATE` are now derived from the actual
 test sequence instead of only the configured `accel_per_hz`. Previously an
